@@ -21,8 +21,8 @@ export type ModuleMeta = {
   metrics: string[]
 }
 
-export type PageResult = {
-  items: EntryRow[]
+export type PageResult<T = EntryRow> = {
+  items: T[]
   total: number
   page: number
   size: number

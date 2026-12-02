@@ -10,6 +10,7 @@ from app.services.safety import SafetyService
 from app.services.worker import WorkerService
 from app.services.concrete import ConcreteService
 from app.services.rebar import RebarService
+from app.services.release import ReleaseService
 from app.services.formwork import FormworkService
 from app.services.test_report import TestReportService
 from app.services.change_order import ChangeOrderService
@@ -32,6 +33,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "worker": WorkerService(),
     "concrete": ConcreteService(),
     "rebar": RebarService(),
+    "release": ReleaseService(),
     "formwork": FormworkService(),
     "test_report": TestReportService(),
     "change_order": ChangeOrderService(),

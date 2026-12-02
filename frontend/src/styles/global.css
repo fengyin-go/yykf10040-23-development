@@ -251,3 +251,70 @@ h2 {
     max-height: 90dvh;
   }
 }
+
+/* ===== 钢筋浇筑放行联动（放行办理 / 砼浇筑 / 钢筋验收共用） ===== */
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.badge-ok {
+  background: #ecfdf3;
+  color: #067647;
+  border-color: #abefc6;
+}
+.badge-warn {
+  background: #fffaeb;
+  color: #b54708;
+  border-color: #fedf89;
+}
+.badge-history {
+  background: #eef4ff;
+  color: #1849a9;
+  border-color: #b2ddff;
+}
+.link-cell {
+  min-width: 9em;
+}
+.cell-muted {
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--muted, #667085);
+  white-space: nowrap;
+}
+.workflow-link {
+  font-weight: 600;
+}
+.sync-todo {
+  background: #f6fef9;
+  border: 1px solid #abefc6;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.sync-todo.hint {
+  background: #f8fafc;
+  border-color: var(--border, #e4e7ec);
+  color: #344054;
+}
+.sync-todo h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: #067647;
+}
+.sync-todo.hint h4 {
+  color: #344e40;
+}
+.sync-todo ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.sync-todo .link {
+  margin-left: 8px;
+  white-space: nowrap;
+}

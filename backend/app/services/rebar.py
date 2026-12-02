@@ -9,7 +9,7 @@ class RebarService(BaseModuleService):
     ENTITY = "钢筋验收"
     OPERATION_TERM = "确认钢筋"
     ACTION_HOLD = None
-    LIST_FIELDS = ["验收部位", "规格等级", "绑扎间距", "保护层厚", "登记编号", "负责人", "附注"]
+    LIST_FIELDS = ["验收部位", "规格等级", "绑扎间距", "保护层厚", "登记编号", "负责人", "附注", "施工段"]
     REQUIRED_FIELDS = ["验收部位", "规格等级", "绑扎间距"]
     STATUS_ORDER = ["草稿", "待确认", "已确认", "已撤回"]
     ACTION_RULES = {"确认钢筋": "已确认", "提交确认": "待确认", "撤回记录": "已撤回"}
